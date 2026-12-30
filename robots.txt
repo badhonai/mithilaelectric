@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mithilaelectric.vercel.app/sitemap.xml
